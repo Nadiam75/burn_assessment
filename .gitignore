@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Data (share separately — not in git)
+dataset/
+
+# Archives
+*.zip
+Archive/
+Archive.zip
+
+# HTML
+*.html
